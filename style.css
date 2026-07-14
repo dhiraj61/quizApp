@@ -1,0 +1,196 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body,html{
+    width: 100%;
+    height: 100%;
+    font-family: 'Courier New', monospace;
+}
+
+body{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+#title{
+    margin-top: 1rem;
+    display: flex;
+    font-size: 1.8rem;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 10%;
+    margin-bottom: 1rem;
+}
+
+#container{
+    width: 100%;
+    height: 80%;
+}
+
+#quizOption{
+    height: 100%;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+#quote{
+    height: 100%;
+    width: 45%;
+    padding: 1rem;
+}
+
+#quote h1{
+    font-size: 3.5rem;
+    line-height: 5rem;
+    line-break: auto;
+}
+
+#imgDivContainer{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+#container1, #container2{
+    width: 49%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#imgContainer{
+    width: 65%;
+    height: 37%;
+    border-radius: 1rem;
+    box-shadow: 3px 3px 3px 3px gray;
+}
+
+#imgContainer:active{
+    scale: 0.95;
+}
+
+button:active{
+    scale: 0.95;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+
+#quizOption button{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    width: 84%;
+    border-radius: 1rem;
+}
+
+#mcqOptions{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;    
+}
+
+#mcqOptions h1{
+    width: 90%;
+    background-color: transparent;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+#mcqOptions p{
+    border: 1px solid white;
+    border-radius: 1rem;
+    padding: 1rem;
+    font-size: 1.5rem;
+    width: 100%;
+}
+
+#mcqOptions div{
+    width: 90%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    gap: 1rem;
+}
+
+#mcqOptions button{
+    padding: 1rem;
+    font-size: 1.5rem;
+    width: 10%;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 1px 1px gray;
+}
+
+#congrats{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: -1rem;
+}
+
+#imgHolder{
+    width: 40%;
+    height: 80%;
+}
+
+#imgHolder img{
+    width: 100%;
+    height: 100%;
+}
+
+#congrats button{
+    padding: 1rem;
+    font-size: 1.5rem;
+    width: 10%;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 1px 1px gray;
+}
+
+#correct{
+    color: green;
+}
+
+#wrong{
+    color: red;
+}
+
+.disabled {
+    pointer-events: none;
+}
+
+.selected {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
